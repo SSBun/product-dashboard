@@ -1,5 +1,7 @@
 # Astro Starter Kit: Minimal
 
+🔗 **Release Version:** [https://caishilin.github.io/product-dashboard/](https://caishilin.github.io/product-dashboard/)
+
 ```sh
 npm create astro@latest -- --template minimal
 ```
